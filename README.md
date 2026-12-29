@@ -12,4 +12,7 @@
 - [Overtime Score Display Review](docs/overtime-score-display-review.md)
 - [Sports Event Time Zone Audit](docs/sports-event-time-zone-audit.md)
 - [Sports Result Source Correction Log](docs/sports-result-source-correction-log.md)
+- [Archived Game Replay Reference Review](docs/archived-game-replay-reference-review.md)
+- [Basketball Standings Tie Display Review](docs/basketball-standings-tie-display-review.md)
+- [Box Score Field Consistency Check](docs/box-score-field-consistency-check.md)
 <!-- github-publisher:index:end -->
