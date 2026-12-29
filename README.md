@@ -9,4 +9,7 @@
 - [Game Status Editorial Label Review](docs/game-status-editorial-label-review.md)
 - [Scoreboard Archive Filter Review](docs/scoreboard-archive-filter-review.md)
 - [Team Name and Logo Identity Review](docs/team-name-and-logo-identity-review.md)
+- [Overtime Score Display Review](docs/overtime-score-display-review.md)
+- [Sports Event Time Zone Audit](docs/sports-event-time-zone-audit.md)
+- [Sports Result Source Correction Log](docs/sports-result-source-correction-log.md)
 <!-- github-publisher:index:end -->
