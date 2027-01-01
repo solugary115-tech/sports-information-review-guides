@@ -18,4 +18,7 @@
 - [Sports Fixture Venue Correction Workflow](docs/sports-fixture-venue-correction-workflow.md)
 - [Sports Season Archive Navigation Review](docs/sports-season-archive-navigation-review.md)
 - [Sports Tie-Break Explanation Audit](docs/sports-tie-break-explanation-audit.md)
+- [Sports Match Status Label Audit](docs/sports-match-status-label-audit.md)
+- [Sports Player Transfer Date Review](docs/sports-player-transfer-date-review.md)
+- [Sports Standings Update Delay Review](docs/sports-standings-update-delay-review.md)
 <!-- github-publisher:index:end -->
