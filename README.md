@@ -15,4 +15,7 @@
 - [Archived Game Replay Reference Review](docs/archived-game-replay-reference-review.md)
 - [Basketball Standings Tie Display Review](docs/basketball-standings-tie-display-review.md)
 - [Box Score Field Consistency Check](docs/box-score-field-consistency-check.md)
+- [Sports Fixture Venue Correction Workflow](docs/sports-fixture-venue-correction-workflow.md)
+- [Sports Season Archive Navigation Review](docs/sports-season-archive-navigation-review.md)
+- [Sports Tie-Break Explanation Audit](docs/sports-tie-break-explanation-audit.md)
 <!-- github-publisher:index:end -->
